@@ -1,0 +1,357 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* shared design */
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.logo h2{
+    font-size: 45px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.color {
+    color: #FD6E0A;
+}
+
+.btn{
+    background-color: #FD6E0A;
+    color: white;
+    border: none;
+    padding: 18px 35px;
+    font-size: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn i{
+    margin-right: 10px;
+}
+
+.btn-contact{
+    background-color: white;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    padding: 18px 35px;
+    font-size: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.first-download {
+    margin-right: 30px;
+}
+
+.section-heading{
+    max-width: 827px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.section-heading h2{
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 30px;
+}
+
+.section-heading p{
+    margin-bottom: 30px;
+    font-size: 18px;
+    line-height: 30px;
+    color: #181818;
+}
+
+.text-center{
+    text-align: center;
+}
+
+/* main style */
+
+header {
+    /* background-color: aqua; */
+    background-color: #FFF8F3;
+    background: url("resources/project-files/images/developer.png") , url("resources/project-files/images/header_bg.png");
+    background-position: 23px 38px , bottom right;
+    background-repeat: no-repeat;
+    padding-top: 50px;
+}
+
+nav {
+    display: flex;
+    margin: 0 auto;
+    width: 71%;
+    max-width: 1140px;
+    /* border: 1px solid red; */
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: white; */
+}
+
+nav .menu a{
+    text-decoration: none;
+    color: #474747;
+    font-size: 20px;
+}
+
+nav .menu {
+    display: flex;
+    list-style-type: none;
+    gap: 51px;
+    justify-content: center;
+    align-items: center;
+}
+
+#banner {
+    /* border: 1px solid red; */
+    margin: 38px 46px 0 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#banner .banner-content{
+    max-width: 585px;
+}
+
+#banner .banner-image{
+    max-width: 584px;
+}
+
+#banner .banner-image img{
+    width: 100%;
+    vertical-align: middle;
+}
+
+#banner .banner-content h2{
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+    margin-bottom: 5px;
+}
+
+#banner .banner-content h1{
+    font-size: 85px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+
+#banner .banner-content p{
+    font-size: 18px;
+    color: #757575;
+    margin-bottom: 20px;
+    line-height: 30px;
+}
+
+#about {
+    margin: 0 auto;
+    padding-top: 130px;
+}
+
+#about .about-container {
+    width: 71%;
+    max-width: 1140px;
+    background-color: #FFF8F3;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 10px;
+    padding: 131px 157px 131px 157px;
+
+}
+
+#about .about-container .about-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    /* border: 1px solid rebeccapurple; */
+}
+
+.about-info .info-card P{
+    font-size: 20px;
+    line-height: 30px;
+    color: #181818;
+}
+
+.about-info .info-card h4{
+    font-size: 20px;
+    color: #181818;
+}
+
+#skills {
+    /* margin: 0 auto; */
+    /* margin-bottom: 50px; */
+    padding-top: 130px;
+}
+
+#skills .skills-container {
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+}
+
+#skills .skills-container .skill-box {
+    display: flex;
+    /* border: 1px solid red; */
+    gap: 24px;
+}
+
+.skill-box .skill-card {
+    /* border: 1px solid red; */
+    padding: 30px;
+    border-radius: 5px;
+    max-width: 267px;
+    box-shadow: 0px 6px 50px 0 #00000027
+}
+
+.skill-box .skill-card h3{
+    padding-top: 30px;
+    padding-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #181818;
+}
+
+.skill-box .skill-card p{
+    color: #757575;
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.skill-box .skill-card img{
+    max-width: 44px;
+}
+
+#resume {
+    margin: 0 auto;
+    padding-top: 130px;
+}
+
+#resume .resume-container {
+    width: 71%;
+    max-width: 1140px;
+    /* border: 1px solid red; */
+    margin: 113px auto 0;
+    display: flex;
+    gap: 24px;
+}
+
+#resume .resume-container hr{
+    margin: 30px 0;
+    color: #D1D1D1;
+}
+
+#resume .resume-container .resume-card {
+    max-width: 511px;
+    margin-right: 47px;
+}
+
+#resume .resume-container .section-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #474747;
+}
+
+#resume .resume-container .resume-card .card-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: #474747;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+}
+
+#resume .resume-container .resume-card .card-info {
+    font-size: 20px;
+    font-weight: 600;
+    color: #757575;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+#resume .resume-container .resume-card .card-text {
+    font-size: 16px;
+    color: #757575;
+    letter-spacing: 0%;
+    margin-bottom: 30px;
+    line-height: 28px;
+}
+
+#resume .text-center button {
+    margin-top: 20px;
+}
+
+footer{
+    margin-top: 130px;
+    padding: 130px 0;
+    background-color: #FFF8F3;
+}
+
+footer .footer-container {
+    display: flex;
+    gap: 117px;
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+footer .socials {
+    max-width: 562px;
+}
+
+footer .footer-container .socials h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #181818;
+}
+
+footer .footer-container .socials p{
+    font-size: 16px;
+    line-height: 28px;
+    color: #474747;
+    margin-bottom: 30px;
+}
+
+footer .footer-container .socials .icons{
+    display: flex;
+}
+
+footer .footer-container .socials .icons a{
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 24px;
+}
+
+footer .footer-container .socials .icons img{
+    max-width: 24px;
+}
+
+footer .footer-container form h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 28px;
+    color: #181818;
+}
+
+.footer-container form input[type="text"] ,
+.footer-container form textarea{
+    border: none;
+    background-color: white;
+    /* background-color: red; */
+    color: #757575;
+    width: 461px;
+    padding: 18px 31px;
+    margin-bottom: 24px;
+    border-radius: 5px;
+}
